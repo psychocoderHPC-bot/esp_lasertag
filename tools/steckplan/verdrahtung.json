@@ -1,0 +1,266 @@
+{
+  "wires": [
+    [
+      "W01",
+      "B1:L18",
+      "B2:A1",
+      "3V3",
+      "red"
+    ],
+    [
+      "W02",
+      "B1:L17",
+      "B2:F2",
+      "GND",
+      "black"
+    ],
+    [
+      "W03",
+      "B1:A12",
+      "B2:A16",
+      "TX / GPIO26",
+      "orange"
+    ],
+    [
+      "W04",
+      "B1:A13",
+      "B2:A25",
+      "RX / GPIO27",
+      "purple"
+    ],
+    [
+      "W05",
+      "B1:A11",
+      "B2:B44",
+      "Feuer / GPIO25",
+      "green"
+    ],
+    [
+      "W06",
+      "B1:A9",
+      "B2:B50",
+      "Laden / GPIO32",
+      "blue"
+    ],
+    [
+      "W07",
+      "B1:A10",
+      "B2:B56",
+      "Neustart / GPIO33",
+      "brown"
+    ],
+    [
+      "W08",
+      "B1:L8",
+      "OLED:SDA",
+      "SDA / GPIO21",
+      "teal"
+    ],
+    [
+      "W09",
+      "B1:L5",
+      "OLED:SCL",
+      "SCL / GPIO22",
+      "goldenrod"
+    ],
+    [
+      "W10",
+      "B2:H1",
+      "OLED:VCC",
+      "3V3",
+      "red"
+    ],
+    [
+      "W11",
+      "B2:H2",
+      "OLED:GND",
+      "GND",
+      "black"
+    ],
+    [
+      "W12",
+      "B2:B1",
+      "B2:F1",
+      "3V3-Bruecke",
+      "red"
+    ],
+    [
+      "W13",
+      "B2:G1",
+      "B2:B32",
+      "3V3 fuer R4",
+      "red"
+    ],
+    [
+      "W14",
+      "B2:A6",
+      "B2:A10",
+      "LED-K nach C",
+      "orange"
+    ],
+    [
+      "W15",
+      "B2:A12",
+      "B2:H14",
+      "Emitter nach GND",
+      "black"
+    ],
+    [
+      "W16",
+      "B2:E20",
+      "B2:F20",
+      "R3 nach GND",
+      "black"
+    ],
+    [
+      "W17",
+      "B2:D26",
+      "B2:H26",
+      "TSOP nach GND",
+      "black"
+    ],
+    [
+      "W18",
+      "B2:J2",
+      "B2:J14",
+      "GND-Verteiler",
+      "black"
+    ],
+    [
+      "W19",
+      "B2:I14",
+      "B2:J20",
+      "GND-Verteiler",
+      "black"
+    ],
+    [
+      "W20",
+      "B2:I20",
+      "B2:J26",
+      "GND-Verteiler",
+      "black"
+    ],
+    [
+      "W21",
+      "B2:I26",
+      "B2:J32",
+      "GND-Verteiler",
+      "black"
+    ],
+    [
+      "W22",
+      "B2:I32",
+      "B2:J46",
+      "GND fuer S1",
+      "black"
+    ],
+    [
+      "W23",
+      "B2:I46",
+      "B2:J52",
+      "GND fuer S2",
+      "black"
+    ],
+    [
+      "W24",
+      "B2:I52",
+      "B2:J58",
+      "GND fuer S3",
+      "black"
+    ]
+  ],
+  "parts": [
+    [
+      "R1",
+      "180 Ω",
+      "B2:E1",
+      "B2:E5"
+    ],
+    [
+      "D1",
+      "TSAL6200 A / K",
+      "B2:C5",
+      "B2:C6"
+    ],
+    [
+      "R2",
+      "1 kΩ",
+      "B2:E11",
+      "B2:E16"
+    ],
+    [
+      "R3",
+      "10 kΩ",
+      "B2:D11",
+      "B2:D20"
+    ],
+    [
+      "R4",
+      "180 Ω",
+      "B2:D27",
+      "B2:E32"
+    ],
+    [
+      "C1",
+      "100 nF",
+      "B2:E26",
+      "B2:E27"
+    ],
+    [
+      "C2",
+      "100 µF: − / +",
+      "B2:A26",
+      "B2:A27"
+    ]
+  ],
+  "components": {
+    "Q1 C": "B2:C10",
+    "Q1 B": "B2:C11",
+    "Q1 E": "B2:C12",
+    "TSOP 1 OUT": "B2:C25",
+    "TSOP 2 GND": "B2:C26",
+    "TSOP 3 VS": "B2:C27",
+    "S1 E44": "B2:E44",
+    "S1 F44": "B2:F44",
+    "S1 E46": "B2:E46",
+    "S1 F46": "B2:F46",
+    "S2 E50": "B2:E50",
+    "S2 F50": "B2:F50",
+    "S2 E52": "B2:E52",
+    "S2 F52": "B2:F52",
+    "S3 E56": "B2:E56",
+    "S3 F56": "B2:F56",
+    "S3 E58": "B2:E58",
+    "S3 F58": "B2:F58",
+    "ESP EN links": "B1:C4",
+    "ESP D23 rechts": "B1:K4",
+    "ESP VP links": "B1:C5",
+    "ESP D22 rechts": "B1:K5",
+    "ESP VN links": "B1:C6",
+    "ESP TX0 rechts": "B1:K6",
+    "ESP D34 links": "B1:C7",
+    "ESP RX0 rechts": "B1:K7",
+    "ESP D35 links": "B1:C8",
+    "ESP D21 rechts": "B1:K8",
+    "ESP D32 links": "B1:C9",
+    "ESP D19 rechts": "B1:K9",
+    "ESP D33 links": "B1:C10",
+    "ESP D18 rechts": "B1:K10",
+    "ESP D25 links": "B1:C11",
+    "ESP D5 rechts": "B1:K11",
+    "ESP D26 links": "B1:C12",
+    "ESP TX2 rechts": "B1:K12",
+    "ESP D27 links": "B1:C13",
+    "ESP RX2 rechts": "B1:K13",
+    "ESP D14 links": "B1:C14",
+    "ESP D4 rechts": "B1:K14",
+    "ESP D12 links": "B1:C15",
+    "ESP D2 rechts": "B1:K15",
+    "ESP D13 links": "B1:C16",
+    "ESP D15 rechts": "B1:K16",
+    "ESP GND links": "B1:C17",
+    "ESP GND rechts": "B1:K17",
+    "ESP Vin links": "B1:C18",
+    "ESP 3V3 rechts": "B1:K18"
+  }
+}

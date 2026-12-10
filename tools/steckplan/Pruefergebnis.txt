@@ -1,0 +1,3 @@
+PASS: vertical Tasterpaarung; alle 13 Netze korrekt und getrennt
+PASS: horizontal Tasterpaarung; alle 13 Netze korrekt und getrennt
+PASS: keine doppelt belegten Stecklöcher; alle Koordinaten im Boardraster

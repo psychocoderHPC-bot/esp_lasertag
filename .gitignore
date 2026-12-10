@@ -1,0 +1,7 @@
+dist/build-logs/
+dist/preview.pdf
+*.bak
+*.bak.*
+__pycache__/
+*.pyc
+.DS_Store
