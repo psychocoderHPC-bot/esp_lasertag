@@ -59,20 +59,20 @@ install_fonts() {
     fi
   done
 
-  if [[ ! -f "$FONT_DIR/JetBrainsMono-Regular.ttf" || ! -f "$FONT_DIR/JetBrainsMono-Bold.ttf" ]]; then
-    log "font JetBrains Mono Regular/Bold"
+  if [[ ! -f "$FONT_DIR/JetBrainsMonoNL-Regular.ttf" || ! -f "$FONT_DIR/JetBrainsMonoNL-Bold.ttf" ]]; then
+    log "font JetBrains Mono NL Regular/Bold (ohne Programmier-Ligaturen)"
     fetch_verify \
       "https://github.com/JetBrains/JetBrainsMono/releases/download/v2.304/JetBrainsMono-2.304.zip" \
       "$TMP_DIR/jetbrainsmono.zip" \
       "6f6376c6ed2960ea8a963cd7387ec9d76e3f629125bc33d1fdcd7eb7012f7bbf"
     local jb
     for jb in Regular Bold; do
-      unzip -p "$TMP_DIR/jetbrainsmono.zip" "fonts/ttf/JetBrainsMono-${jb}.ttf" \
-        > "$FONT_DIR/JetBrainsMono-${jb}.ttf"
+      unzip -p "$TMP_DIR/jetbrainsmono.zip" "fonts/ttf/JetBrainsMonoNL-${jb}.ttf" \
+        > "$FONT_DIR/JetBrainsMonoNL-${jb}.ttf"
     done
     unzip -p "$TMP_DIR/jetbrainsmono.zip" OFL.txt > "$FONT_DIR/OFL-JetBrainsMono.txt"
   else
-    log "JetBrains Mono already present"
+    log "JetBrains Mono NL already present"
   fi
 
   if [[ ! -f "$FONT_DIR/OFL-AtkinsonHyperlegible.txt" ]]; then
@@ -84,8 +84,8 @@ install_fonts() {
   families="$(typst fonts --font-path "$FONT_DIR")"
   grep -qx "Atkinson Hyperlegible" <<<"$families" \
     || die "font family 'Atkinson Hyperlegible' not found by typst"
-  grep -qx "JetBrains Mono" <<<"$families" \
-    || die "font family 'JetBrains Mono' not found by typst"
+  grep -qx "JetBrains Mono NL" <<<"$families" \
+    || die "font family 'JetBrains Mono NL' not found by typst"
   log "typst sees both font families"
 }
 

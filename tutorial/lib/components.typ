@@ -176,7 +176,7 @@
     )[
       #_caption(filename, title, continuation: ci > 0)
       #block(width: 100%, fill: surface, inset: (x: 8pt, y: 6pt))[
-        #show raw: set text(font: font-mono, size: 8pt)
+        #set text(font: font-mono, size: 8pt)
         #grid(
           columns: (auto, 1fr),
           column-gutter: 10pt,
