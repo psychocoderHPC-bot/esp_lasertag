@@ -31,7 +31,7 @@ mit `#show: book` und bindet die Kapiteldateien ein.
   und `>=` erscheinen dadurch als ASCII-Zeichen, nicht als Ligatur-Glyphen.
 - Die Listings setzen die Mono-Schrift lexikalisch (`#set text`), nicht über
   eine `show raw`-Regel. So bleiben die Zeichen auch bei einem Fontwechsel ASCII.
-- Listings werden seitenweise in Blöcken von höchstens 52 Zeilen gesetzt; der
+- Listings werden seitenweise in Blöcken von höchstens 58 Zeilen gesetzt; der
   letzte Block behält mindestens 8 Zeilen, damit kein Einzeiler-Rest entsteht.
 - Der Code wird per `read()` direkt aus `code/` gelesen. Änderungen am Sketch
   erscheinen nach `tools/render.sh` im PDF; nichts wird doppelt gepflegt.
