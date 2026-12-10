@@ -20,7 +20,7 @@
 #let line-color = palette.line
 
 #let font-body = "Atkinson Hyperlegible"
-#let font-mono = "JetBrains Mono"
+#let font-mono = "JetBrains Mono NL"
 #let book-title = "Lasertag selber bauen"
 #let book-subtitle = "dein Kurs in 16 kleinen Schritten"
 #let book-version = "Version 1.0 · Stand Dezember 2026"
